@@ -1,0 +1,15 @@
+.cardbox {
+
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 1200px;
+    gap: 20px;
+    background-color: cornflowerblue;
+    padding: 20px;
+    margin: 20px auto;
+}
+
+.flexbox {
+    display: flex;
+}

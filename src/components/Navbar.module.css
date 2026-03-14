@@ -1,0 +1,18 @@
+nav {
+    text-align: center;
+    background-color: cornflowerblue;
+    padding: 1rem;
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.links {
+    color: whitesmoke;
+    text-decoration: none;
+    padding: 1rem;
+    font-weight: 1000;
+}
+
+a.active {
+    text-decoration: underline;
+}
